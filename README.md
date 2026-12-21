@@ -4,6 +4,8 @@
 
 In-process VAST, VMAP and DAAST validation for Go, backed by the [vastlint](https://github.com/aleksUIX/vastlint) rule engine. One `Engine` interface, two ways to run the engine, identical findings from both.
 
+[VAST 4.4.1](https://vastlint.org/docs/vast-4-4/) uses `<VAST version="4.4">`. In a Linear or NonLinear SIMID `InteractiveCreativeFile`, supply a URI or a single non-empty `HTMLResource`. VASTlint 0.17.0 reports `VAST-4.4-simid-payload` if the payload is empty or mixes both forms.
+
 ```sh
 go get github.com/aleksUIX/vastlint-go
 ```

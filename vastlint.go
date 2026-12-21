@@ -1,5 +1,7 @@
 // Package vastlint validates IAB VAST, VMAP and DAAST XML in-process from Go.
 //
+// Version 0.17.0 checks VAST 4.4.1 inline SIMID HTML in documents declaring 4.4.
+//
 // The rules live in the Rust engine vastlint-core. This package runs that engine
 // one of two ways behind the same interface:
 //
